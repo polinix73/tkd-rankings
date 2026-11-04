@@ -10,7 +10,7 @@
     "rank": 2,
     "name": "Maja SRHOJ",
     "country": "CRO",
-    "points": 316.77,
+    "points": 313.59,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/croatia-size2.png"
   },
   {
@@ -24,22 +24,22 @@
     "rank": 4,
     "name": "Teodora DONOVIC",
     "country": "MNE",
-    "points": 148.75,
+    "points": 186.75,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/montenegro-size2.png"
   },
   {
     "rank": 5,
+    "name": "EBRAR ACAR",
+    "country": "TUR",
+    "points": 123.11,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
+  },
+  {
+    "rank": 6,
     "name": "Ayla Gabriele AKIN",
     "country": "GER",
     "points": 114.06,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/germany-size2.png"
-  },
-  {
-    "rank": 6,
-    "name": "EBRAR ACAR",
-    "country": "TUR",
-    "points": 114.04,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
   },
   {
     "rank": 7,
@@ -59,14 +59,14 @@
     "rank": 9,
     "name": "Evgenia - Antonia MAVROUDI",
     "country": "GRE",
-    "points": 92.85,
+    "points": 95.55,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
     "rank": 10,
     "name": "Andrea DJORDJEVIC",
     "country": "SER",
-    "points": 91,
+    "points": 88.5,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/serbia-size2.png"
   },
   {
@@ -78,45 +78,45 @@
   },
   {
     "rank": 12,
-    "name": "ZEYNEP NIL MENEKSE",
-    "country": "TUR",
-    "points": 71.84,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
+    "name": "Vanja RANKOV",
+    "country": "SER",
+    "points": 80,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/serbia-size2.png"
   },
   {
     "rank": 13,
+    "name": "Elena ILIC",
+    "country": "SER",
+    "points": 71.39,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/serbia-size2.png"
+  },
+  {
+    "rank": 14,
     "name": "AIKATERINI TSOULOUFA",
     "country": "GRE",
     "points": 70.8,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 14,
-    "name": "Niëlle VROEGH",
-    "country": "NED",
-    "points": 66.64,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/netherlands-size2.png"
+    "rank": 15,
+    "name": "AGAPI ROUKOU",
+    "country": "GRE",
+    "points": 66.99,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 15,
+    "rank": 16,
+    "name": "ZEYNEP NIL MENEKSE",
+    "country": "TUR",
+    "points": 66.44,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
+  },
+  {
+    "rank": 17,
     "name": "Leyla DACIC",
     "country": "SUI",
     "points": 64.21,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/switzerland-size2.png"
-  },
-  {
-    "rank": 16,
-    "name": "Elena ILIC",
-    "country": "SER",
-    "points": 62.32,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/serbia-size2.png"
-  },
-  {
-    "rank": 17,
-    "name": "Seyni SANE",
-    "country": "FRA",
-    "points": 61.46,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/france-size2.png"
   },
   {
     "rank": 18,
@@ -127,538 +127,587 @@
   },
   {
     "rank": 19,
-    "name": "AGAPI ROUKOU",
-    "country": "GRE",
-    "points": 54.03,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
+    "name": "Seyni SANE",
+    "country": "FRA",
+    "points": 58.46,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/france-size2.png"
   },
   {
     "rank": 20,
+    "name": "Niëlle VROEGH",
+    "country": "NED",
+    "points": 55.16,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/netherlands-size2.png"
+  },
+  {
+    "rank": 21,
+    "name": "Lena Milica DJURIC",
+    "country": "GER",
+    "points": 54.72,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/germany-size2.png"
+  },
+  {
+    "rank": 22,
     "name": "MILANA ABDULGALIMOVA",
     "country": "RUS",
     "points": 50.4,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/russia-size2.png"
   },
   {
-    "rank": 21,
+    "rank": 23,
     "name": "Caitlin DE BOER",
     "country": "NED",
     "points": 46.81,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/netherlands-size2.png"
   },
   {
-    "rank": 22,
-    "name": "Eleni PRAMATIOTI",
-    "country": "GRE",
-    "points": 36.6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
-  },
-  {
-    "rank": 23,
-    "name": "ELENI ADAMIDOU",
-    "country": "GRE",
-    "points": 36.1,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
-  },
-  {
     "rank": 24,
-    "name": "Lena Milica DJURIC",
-    "country": "GER",
-    "points": 34.62,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/germany-size2.png"
+    "name": "Anna Gertrud GRUBER",
+    "country": "ITA",
+    "points": 35.52,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
   },
   {
     "rank": 25,
+    "name": "Eleni PRAMATIOTI",
+    "country": "GRE",
+    "points": 35.1,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
+  },
+  {
+    "rank": 26,
+    "name": "Ascenzi SERENA",
+    "country": "ITA",
+    "points": 34.56,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
+  },
+  {
+    "rank": 27,
+    "name": "ELENI ADAMIDOU",
+    "country": "GRE",
+    "points": 33.6,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
+  },
+  {
+    "rank": 28,
+    "name": "AYSE ZEHRA YEGUL",
+    "country": "TUR",
+    "points": 32.54,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
+  },
+  {
+    "rank": 29,
+    "name": "Dunja DOBRIC",
+    "country": "SER",
+    "points": 30.67,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/serbia-size2.png"
+  },
+  {
+    "rank": 30,
+    "name": "Dhuti PRASHANTH",
+    "country": "GER",
+    "points": 30.19,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/germany-size2.png"
+  },
+  {
+    "rank": 31,
     "name": "Jennifer Stella DONATO",
     "country": "ITA",
     "points": 30,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
   },
   {
-    "rank": 26,
-    "name": "Anna Gertrud GRUBER",
-    "country": "ITA",
-    "points": 29.52,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
-  },
-  {
-    "rank": 27,
+    "rank": 32,
     "name": "Sarah Natasha FEMER-PEDERSEN",
     "country": "NOR",
     "points": 26.54,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/norway-size2.png"
   },
   {
-    "rank": 28,
+    "rank": 33,
     "name": "RAFAELA MEIRELLES DA COSTA",
     "country": "BRA",
     "points": 26,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/brazil-size2.png"
   },
   {
-    "rank": 29,
-    "name": "AYSE ZEHRA YEGUL",
-    "country": "TUR",
-    "points": 23.47,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
+    "rank": 34,
+    "name": "Gabrijela BRZOVIC",
+    "country": "CRO",
+    "points": 24.96,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/croatia-size2.png"
   },
   {
-    "rank": 30,
+    "rank": 35,
     "name": "IOANNA CHRISTOPOULOU",
     "country": "GRE",
     "points": 22.03,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 31,
-    "name": "Nirmine ZBAIR",
-    "country": "FRA",
-    "points": 21.6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/france-size2.png"
-  },
-  {
-    "rank": 31,
+    "rank": 36,
     "name": "Amina AZIZOV",
     "country": "EST",
     "points": 21.6,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/estonia-size2.png"
   },
   {
-    "rank": 31,
-    "name": "Ascenzi SERENA",
-    "country": "ITA",
+    "rank": 36,
+    "name": "Nirmine ZBAIR",
+    "country": "FRA",
     "points": 21.6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
-  },
-  {
-    "rank": 31,
-    "name": "Dunja DOBRIC",
-    "country": "SER",
-    "points": 21.6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/serbia-size2.png"
-  },
-  {
-    "rank": 35,
-    "name": "Dhuti PRASHANTH",
-    "country": "GER",
-    "points": 21.12,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/germany-size2.png"
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/france-size2.png"
   },
   {
     "rank": 36,
+    "name": "Kossara IVANOVA",
+    "country": "BUL",
+    "points": 21.6,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/bulgaria-size2.png"
+  },
+  {
+    "rank": 39,
     "name": "Iryna MAZUR",
     "country": "UKR",
     "points": 21.05,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/ukraine-size2.png"
   },
   {
-    "rank": 37,
+    "rank": 40,
     "name": "Marija AHLBIN",
     "country": "SWE",
     "points": 20.89,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/sweden-size2.png"
   },
   {
-    "rank": 38,
+    "rank": 41,
     "name": "Zoe ARES MERINO",
     "country": "ESP",
     "points": 20.8,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
   },
   {
-    "rank": 39,
+    "rank": 42,
     "name": "Asia Sofia MARLETTA",
     "country": "ITA",
     "points": 20.16,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
   },
   {
-    "rank": 40,
-    "name": "Vanja RANKOV",
-    "country": "SER",
+    "rank": 43,
+    "name": "Giulia Maria BRANCALE",
+    "country": "ITA",
     "points": 20,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/serbia-size2.png"
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
   },
   {
-    "rank": 41,
+    "rank": 43,
+    "name": "Kateryna BOHATYROVA",
+    "country": "UKR",
+    "points": 20,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/ukraine-size2.png"
+  },
+  {
+    "rank": 45,
     "name": "Ruken KARHAN",
     "country": "TUR",
     "points": 19.07,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
   },
   {
-    "rank": 42,
+    "rank": 46,
+    "name": "Korale UZKURAITYTE",
+    "country": "LTU",
+    "points": 18.67,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/lithuania-size2.png"
+  },
+  {
+    "rank": 47,
     "name": "ELENI TOMASIDOU",
     "country": "CYP",
     "points": 18.14,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/cyprus-size2.png"
   },
   {
-    "rank": 43,
-    "name": "Miloslava KRUGLIKA",
-    "country": "LAT",
-    "points": 18,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/latvia-size2.png"
-  },
-  {
-    "rank": 43,
+    "rank": 48,
     "name": "Sara DZAFIC",
     "country": "BIH",
     "points": 18,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/bosnia-and-herzegovina-size2.png"
   },
   {
-    "rank": 45,
-    "name": "Laura ELISHA",
-    "country": "FRA",
-    "points": 17.2,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/france-size2.png"
-  },
-  {
-    "rank": 45,
+    "rank": 49,
     "name": "MELEK CEKIM",
     "country": "TUR",
     "points": 17.2,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
   },
   {
-    "rank": 47,
-    "name": "Korale UZKURAITYTE",
-    "country": "LTU",
-    "points": 15.07,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/lithuania-size2.png"
+    "rank": 50,
+    "name": "Laura ELISHA",
+    "country": "FRA",
+    "points": 15.4,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/france-size2.png"
   },
   {
-    "rank": 48,
+    "rank": 51,
     "name": "Tamara GAKOVIC",
     "country": "SER",
     "points": 15.02,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/serbia-size2.png"
   },
   {
-    "rank": 49,
+    "rank": 52,
+    "name": "Miloslava KRUGLIKA",
+    "country": "LAT",
+    "points": 15,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/latvia-size2.png"
+  },
+  {
+    "rank": 53,
+    "name": "Carla ÁLVAREZ SACO",
+    "country": "ESP",
+    "points": 13.6,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
+  },
+  {
+    "rank": 54,
+    "name": "MIA KRANJČEC",
+    "country": "CRO",
+    "points": 12.96,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/croatia-size2.png"
+  },
+  {
+    "rank": 55,
     "name": "TATSIANA HUTYRCHYK",
     "country": "BLR",
     "points": 12.7,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/belarus-size2.png"
   },
   {
-    "rank": 50,
+    "rank": 56,
     "name": "Elena LUKOVAC",
     "country": "MNE",
     "points": 12.67,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/montenegro-size2.png"
   },
   {
-    "rank": 51,
+    "rank": 57,
     "name": "MELEK TUANA BEKMEZ",
     "country": "TUR",
     "points": 12.6,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
   },
   {
-    "rank": 52,
+    "rank": 58,
     "name": "SARA ŽIŽIĆ",
     "country": "CRO",
     "points": 12.06,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/croatia-size2.png"
   },
   {
-    "rank": 53,
-    "name": "Gabrijela BRZOVIC",
-    "country": "CRO",
-    "points": 12,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/croatia-size2.png"
+    "rank": 59,
+    "name": "Caroline SCHREINER",
+    "country": "DEN",
+    "points": 11.23,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/denmark-size2.png"
   },
   {
-    "rank": 54,
-    "name": "Kateryna BOHATYROVA",
-    "country": "UKR",
-    "points": 10,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/ukraine-size2.png"
+    "rank": 60,
+    "name": "Lajla CEBO",
+    "country": "BIH",
+    "points": 10.4,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/bosnia-and-herzegovina-size2.png"
   },
   {
-    "rank": 54,
-    "name": "TORGYN ALIMKHAN",
-    "country": "KAZ",
-    "points": 10,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/kazakhstan-size2.png"
-  },
-  {
-    "rank": 54,
+    "rank": 61,
     "name": "Yejin SHIN",
     "country": "KOR",
     "points": 10,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/kta-size2.png"
   },
   {
-    "rank": 54,
-    "name": "Sofiia VASKOVSKA",
-    "country": "FIN",
+    "rank": 61,
+    "name": "TORGYN ALIMKHAN",
+    "country": "KAZ",
     "points": 10,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/finland-size2.png"
-  },
-  {
-    "rank": 54,
-    "name": "Ksenija PIZANE",
-    "country": "LAT",
-    "points": 10,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/latvia-size2.png"
-  },
-  {
-    "rank": 54,
-    "name": "Carla ÁLVAREZ SACO",
-    "country": "ESP",
-    "points": 10,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
-  },
-  {
-    "rank": 54,
-    "name": "Giulia Maria BRANCALE",
-    "country": "ITA",
-    "points": 10,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/kazakhstan-size2.png"
   },
   {
     "rank": 61,
+    "name": "Ivona MAMIC",
+    "country": "BIH",
+    "points": 10,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/bosnia-and-herzegovina-size2.png"
+  },
+  {
+    "rank": 64,
     "name": "Amina BAGADZIEVA",
     "country": "RUS",
     "points": 9.07,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/russia-size2.png"
   },
   {
-    "rank": 61,
+    "rank": 64,
     "name": "Alexandra PAPADIMATOU",
     "country": "GRE",
     "points": 9.07,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 63,
+    "rank": 64,
+    "name": "Andjela OSTOJIC",
+    "country": "SER",
+    "points": 9.07,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/serbia-size2.png"
+  },
+  {
+    "rank": 67,
     "name": "Basma NADMI",
     "country": "FRA",
     "points": 8.82,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/france-size2.png"
   },
   {
-    "rank": 64,
+    "rank": 68,
     "name": "Claudia MUNIESA GRACIA",
     "country": "ESP",
     "points": 7.62,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
   },
   {
-    "rank": 65,
-    "name": "ELENI KONSTANTINIDOU",
-    "country": "GRE",
-    "points": 7.2,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
+    "rank": 69,
+    "name": "Ksenija PIZANE",
+    "country": "LAT",
+    "points": 7.5,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/latvia-size2.png"
   },
   {
-    "rank": 65,
+    "rank": 69,
+    "name": "Sofiia VASKOVSKA",
+    "country": "FIN",
+    "points": 7.5,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/finland-size2.png"
+  },
+  {
+    "rank": 71,
     "name": "Daria SLEDZINSKA",
     "country": "POL",
     "points": 7.2,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/poland-size2.png"
   },
   {
-    "rank": 67,
+    "rank": 71,
+    "name": "ELENI KONSTANTINIDOU",
+    "country": "GRE",
+    "points": 7.2,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
+  },
+  {
+    "rank": 73,
     "name": "Zeynep Hale ERDEM",
     "country": "TUR",
     "points": 6.84,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
   },
   {
-    "rank": 68,
-    "name": "Lajla CEBO",
-    "country": "BIH",
-    "points": 6.8,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/bosnia-and-herzegovina-size2.png"
-  },
-  {
-    "rank": 68,
+    "rank": 74,
     "name": "Dorottya VANKÓ BODNÁR",
     "country": "HUN",
     "points": 6.8,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/hungary-size2.png"
   },
   {
-    "rank": 70,
-    "name": "Lala ISMAYILZADA",
-    "country": "AZE",
-    "points": 6.48,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/azerbaijan-size2.png"
-  },
-  {
-    "rank": 70,
+    "rank": 75,
     "name": "ECRIN DILBER",
     "country": "TUR",
     "points": 6.48,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
   },
   {
-    "rank": 72,
+    "rank": 75,
+    "name": "Lala ISMAYILZADA",
+    "country": "AZE",
+    "points": 6.48,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/azerbaijan-size2.png"
+  },
+  {
+    "rank": 77,
     "name": "Lia SILVA",
     "country": "POR",
     "points": 6.35,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/portugal-size2.png"
   },
   {
-    "rank": 73,
+    "rank": 78,
     "name": "Balgerim OTEGEN",
     "country": "KAZ",
     "points": 6,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/kazakhstan-size2.png"
   },
   {
-    "rank": 73,
+    "rank": 78,
     "name": "Inês Truta BORGES",
     "country": "POR",
     "points": 6,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/portugal-size2.png"
   },
   {
-    "rank": 75,
-    "name": "Negin AZIZI",
-    "country": "IRI",
-    "points": 5.4,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/iran-size2.png"
+    "rank": 78,
+    "name": "KONSTANTINA ALMASIDOU",
+    "country": "GRE",
+    "points": 6,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 75,
+    "rank": 81,
     "name": "ELIF SALMAN",
     "country": "TUR",
     "points": 5.4,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
   },
   {
-    "rank": 77,
-    "name": "Adèle LÖÖF",
-    "country": "SWE",
-    "points": 3.6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/sweden-size2.png"
+    "rank": 81,
+    "name": "Negin AZIZI",
+    "country": "IRI",
+    "points": 5.4,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/iran-size2.png"
   },
   {
-    "rank": 77,
-    "name": "Izabela SPICZKO",
-    "country": "POL",
-    "points": 3.6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/poland-size2.png"
-  },
-  {
-    "rank": 77,
-    "name": "Karolina KOWALSKA",
-    "country": "POL",
-    "points": 3.6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/poland-size2.png"
-  },
-  {
-    "rank": 77,
-    "name": "Ulyana MIKHEYENKA",
-    "country": "BLR",
-    "points": 3.6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/belarus-size2.png"
-  },
-  {
-    "rank": 77,
-    "name": "Lærke Bojer CHRISTENSEN",
-    "country": "DEN",
-    "points": 3.6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/denmark-size2.png"
-  },
-  {
-    "rank": 77,
-    "name": "STEPHANI VALENTE SILVESTRE",
-    "country": "BRA",
-    "points": 3.6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/brazil-size2.png"
-  },
-  {
-    "rank": 77,
+    "rank": 83,
     "name": "SHEIMA LAMINE",
     "country": "FRA",
     "points": 3.6,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/france-size2.png"
   },
   {
-    "rank": 77,
-    "name": "Santa PETROCENKO",
-    "country": "LAT",
+    "rank": 83,
+    "name": "STEPHANI VALENTE SILVESTRE",
+    "country": "BRA",
     "points": 3.6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/latvia-size2.png"
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/brazil-size2.png"
   },
   {
-    "rank": 77,
+    "rank": 83,
+    "name": "Adèle LÖÖF",
+    "country": "SWE",
+    "points": 3.6,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/sweden-size2.png"
+  },
+  {
+    "rank": 83,
     "name": "Paula María PURRIÑOS ROMERO",
     "country": "ESP",
     "points": 3.6,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
   },
   {
-    "rank": 86,
+    "rank": 83,
+    "name": "Santa PETROCENKO",
+    "country": "LAT",
+    "points": 3.6,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/latvia-size2.png"
+  },
+  {
+    "rank": 83,
+    "name": "Lærke Bojer CHRISTENSEN",
+    "country": "DEN",
+    "points": 3.6,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/denmark-size2.png"
+  },
+  {
+    "rank": 83,
+    "name": "Ulyana MIKHEYENKA",
+    "country": "BLR",
+    "points": 3.6,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/belarus-size2.png"
+  },
+  {
+    "rank": 83,
+    "name": "Karolina KOWALSKA",
+    "country": "POL",
+    "points": 3.6,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/poland-size2.png"
+  },
+  {
+    "rank": 83,
+    "name": "Izabela SPICZKO",
+    "country": "POL",
+    "points": 3.6,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/poland-size2.png"
+  },
+  {
+    "rank": 92,
     "name": "Nazli Yagmur KORKMAZ",
     "country": "TUR",
     "points": 3.24,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
   },
   {
-    "rank": 87,
+    "rank": 93,
     "name": "Nimfeliia FEDOROK",
     "country": "RUS",
     "points": 3.02,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/russia-size2.png"
   },
   {
-    "rank": 88,
+    "rank": 94,
     "name": "Umbelina GERVAIS",
     "country": "BEL",
     "points": 2.7,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/belgium-size2.png"
   },
   {
-    "rank": 88,
+    "rank": 94,
     "name": "OLGA KOSTOMOIRI",
     "country": "GRE",
     "points": 2.7,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 90,
+    "rank": 96,
     "name": "Naida MAKASHERIPOVA",
     "country": "RUS",
     "points": 2.27,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/russia-size2.png"
   },
   {
-    "rank": 91,
-    "name": "IKRA AKCADAG",
-    "country": "TUR",
-    "points": 2.16,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
-  },
-  {
-    "rank": 91,
-    "name": "YASEMIN ECRIN SOLDAMLI",
-    "country": "TUR",
-    "points": 2.16,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
-  },
-  {
-    "rank": 91,
+    "rank": 97,
     "name": "ELANUR AKYOL",
     "country": "TUR",
     "points": 2.16,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
   },
   {
-    "rank": 91,
+    "rank": 97,
+    "name": "Tosca PIEROSARA",
+    "country": "ITA",
+    "points": 2.16,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
+  },
+  {
+    "rank": 97,
     "name": "Fatma Su DEMIR",
     "country": "TUR",
     "points": 2.16,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
   },
   {
-    "rank": 95,
+    "rank": 97,
+    "name": "YASEMIN ECRIN SOLDAMLI",
+    "country": "TUR",
+    "points": 2.16,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
+  },
+  {
+    "rank": 97,
+    "name": "IKRA AKCADAG",
+    "country": "TUR",
+    "points": 2.16,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
+  },
+  {
+    "rank": 102,
     "name": "Angelina MELZENBACH",
     "country": "GER",
     "points": 1.08,
