@@ -1,52 +1,52 @@
 [
   {
     "rank": 1,
-    "name": "Gabriel DERENOV",
-    "country": "MDA",
-    "points": 128.48,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/moldova-size2.png"
-  },
-  {
-    "rank": 2,
     "name": "Vladislav KRASTEV",
     "country": "BUL",
     "points": 128,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/bulgaria-size2.png"
   },
   {
-    "rank": 3,
+    "rank": 2,
     "name": "Liam SZÖLLÖSY",
     "country": "LUX",
-    "points": 106.7,
+    "points": 115.34,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/luxembourg-size2.png"
   },
   {
-    "rank": 4,
+    "rank": 3,
     "name": "Jakob TESAR",
     "country": "SLO",
-    "points": 80.48,
+    "points": 86.53,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/slovenia-size2.png"
   },
   {
-    "rank": 5,
+    "rank": 4,
     "name": "VAIOS KAZANAS",
     "country": "GRE",
     "points": 74.28,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
+    "rank": 5,
+    "name": "Louis HEDWORTH",
+    "country": "GBR",
+    "points": 66.45,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/great-britain-size2.png"
+  },
+  {
     "rank": 6,
-    "name": "Teodor MITIĆ",
+    "name": "Ilija VUKADINOVIC",
     "country": "SER",
-    "points": 61.28,
+    "points": 61.52,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/serbia-size2.png"
   },
   {
     "rank": 7,
-    "name": "Louis HEDWORTH",
-    "country": "GBR",
-    "points": 60.4,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/great-britain-size2.png"
+    "name": "Teodor MITIĆ",
+    "country": "SER",
+    "points": 61.28,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/serbia-size2.png"
   },
   {
     "rank": 8,
@@ -64,24 +64,24 @@
   },
   {
     "rank": 10,
-    "name": "Ilija VUKADINOVIC",
-    "country": "SER",
-    "points": 47.12,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/serbia-size2.png"
+    "name": "Paulius ZIURAUSKAS",
+    "country": "LTU",
+    "points": 45.2,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/lithuania-size2.png"
   },
   {
     "rank": 11,
+    "name": "Agoney GONZALEZ GARCIA",
+    "country": "ESP",
+    "points": 44.8,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
+  },
+  {
+    "rank": 12,
     "name": "THEODOROS PANTOS",
     "country": "GRE",
     "points": 44.4,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
-  },
-  {
-    "rank": 12,
-    "name": "SEFA YILMAZ",
-    "country": "TUR",
-    "points": 43.6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
   },
   {
     "rank": 13,
@@ -94,302 +94,302 @@
     "rank": 14,
     "name": "PAVLOS NIKOLAOU",
     "country": "CYP",
-    "points": 34.56,
+    "points": 40.61,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/cyprus-size2.png"
   },
   {
     "rank": 15,
+    "name": "Sava VUJISIC",
+    "country": "MNE",
+    "points": 39.6,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/montenegro-size2.png"
+  },
+  {
+    "rank": 16,
+    "name": "Djordje KRSTIC",
+    "country": "SER",
+    "points": 35.71,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/serbia-size2.png"
+  },
+  {
+    "rank": 17,
+    "name": "Matteo Simone SERBAN",
+    "country": "ITA",
+    "points": 35.12,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
+  },
+  {
+    "rank": 18,
     "name": "Suleyman HAILEL",
     "country": "FRA",
     "points": 33.36,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/france-size2.png"
   },
   {
-    "rank": 16,
+    "rank": 19,
     "name": "Victor DANILA",
     "country": "ROU",
     "points": 32.96,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/romania-size2.png"
   },
   {
-    "rank": 17,
+    "rank": 20,
     "name": "Nikola ILIEV",
     "country": "BUL",
     "points": 31.44,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/bulgaria-size2.png"
   },
   {
-    "rank": 18,
-    "name": "Djordje KRSTIC",
-    "country": "SER",
-    "points": 29.66,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/serbia-size2.png"
-  },
-  {
-    "rank": 19,
-    "name": "Sava VUJISIC",
-    "country": "MNE",
-    "points": 27.6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/montenegro-size2.png"
-  },
-  {
-    "rank": 20,
+    "rank": 21,
     "name": "Mika PUH",
     "country": "GER",
     "points": 27.24,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/germany-size2.png"
   },
   {
-    "rank": 21,
-    "name": "Matteo Simone SERBAN",
-    "country": "ITA",
-    "points": 26.48,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
-  },
-  {
     "rank": 22,
-    "name": "Paulius ZIURAUSKAS",
-    "country": "LTU",
-    "points": 25.2,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/lithuania-size2.png"
+    "name": "Robin BOULANGER",
+    "country": "BEL",
+    "points": 26.85,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/belgium-size2.png"
   },
   {
     "rank": 23,
+    "name": "Cian HAYDEN",
+    "country": "IRL",
+    "points": 26.64,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/ireland-size2.png"
+  },
+  {
+    "rank": 24,
+    "name": "Devin POSTI",
+    "country": "SWE",
+    "points": 25.65,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/sweden-size2.png"
+  },
+  {
+    "rank": 25,
     "name": "Nicolas CASTRO MACHADO",
     "country": "ESP",
     "points": 24.62,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
   },
   {
-    "rank": 24,
+    "rank": 26,
+    "name": "KONSTANTINOS TEKISTIRMAS",
+    "country": "GRE",
+    "points": 24.23,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
+  },
+  {
+    "rank": 27,
     "name": "PETROS PITTAS",
     "country": "CYP",
     "points": 22.5,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/cyprus-size2.png"
   },
   {
-    "rank": 25,
+    "rank": 28,
+    "name": "Boris OGNYANOV",
+    "country": "BUL",
+    "points": 22.23,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/bulgaria-size2.png"
+  },
+  {
+    "rank": 29,
+    "name": "Lisandros KHACHATRYAN",
+    "country": "GER",
+    "points": 21.6,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/germany-size2.png"
+  },
+  {
+    "rank": 30,
     "name": "ANTONIOS KOTIDIS",
     "country": "GRE",
     "points": 21.6,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 26,
-    "name": "Alessandro BRATU",
-    "country": "ITA",
-    "points": 21.55,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
-  },
-  {
-    "rank": 27,
-    "name": "Agoney GONZALEZ GARCIA",
-    "country": "ESP",
-    "points": 20.8,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
-  },
-  {
-    "rank": 28,
-    "name": "Robin BOULANGER",
-    "country": "BEL",
-    "points": 20.8,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/belgium-size2.png"
-  },
-  {
-    "rank": 29,
+    "rank": 31,
     "name": "Khalid AHMED",
     "country": "GBR",
     "points": 20.4,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/great-britain-size2.png"
   },
   {
-    "rank": 30,
-    "name": "KONSTANTINOS TEKISTIRMAS",
-    "country": "GRE",
-    "points": 20,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
-  },
-  {
-    "rank": 31,
-    "name": "Kirill VAKULIUK",
-    "country": "RUS",
-    "points": 20,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/russia-size2.png"
-  },
-  {
     "rank": 32,
+    "name": "Dombi PATRIK",
+    "country": "ROU",
+    "points": 20.21,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/romania-size2.png"
+  },
+  {
+    "rank": 33,
+    "name": "Alessandro BRATU",
+    "country": "ITA",
+    "points": 20.05,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
+  },
+  {
+    "rank": 34,
     "name": "Jordan PHIBEL",
     "country": "FRA",
     "points": 20,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/france-size2.png"
   },
   {
-    "rank": 33,
+    "rank": 35,
     "name": "KONSTANTINOS TSAKISTARAS",
     "country": "GRE",
     "points": 19.68,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 34,
-    "name": "YAGIZ MARAKLI",
-    "country": "TUR",
-    "points": 19.55,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
+    "rank": 36,
+    "name": "EFTHYMIOS THEODORIDIS",
+    "country": "GRE",
+    "points": 19.66,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 35,
+    "rank": 37,
+    "name": "MILOŠ KRSTIC",
+    "country": "SER",
+    "points": 19.07,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/serbia-size2.png"
+  },
+  {
+    "rank": 38,
+    "name": "Kristijan TIMARAC",
+    "country": "SER",
+    "points": 18.96,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/serbia-size2.png"
+  },
+  {
+    "rank": 39,
+    "name": "ANDREAS KONTOGEORGAKOPOULOS",
+    "country": "GRE",
+    "points": 18.55,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
+  },
+  {
+    "rank": 40,
     "name": "Antonio ARSOVSKI",
     "country": "MKD",
     "points": 18.43,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/macedonia-size2.png"
   },
   {
-    "rank": 36,
-    "name": "Cian HAYDEN",
-    "country": "IRL",
-    "points": 18,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/ireland-size2.png"
-  },
-  {
-    "rank": 37,
-    "name": "EFTHYMIOS THEODORIDIS",
-    "country": "GRE",
-    "points": 17.5,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
-  },
-  {
-    "rank": 38,
+    "rank": 41,
     "name": "Alessandro GAZZILLO",
     "country": "ITA",
     "points": 17.17,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
   },
   {
-    "rank": 39,
-    "name": "Devin POSTI",
-    "country": "SWE",
-    "points": 17.01,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/sweden-size2.png"
-  },
-  {
-    "rank": 40,
+    "rank": 42,
     "name": "Noé ABOU",
     "country": "FRA",
     "points": 16.99,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/france-size2.png"
   },
   {
-    "rank": 41,
+    "rank": 43,
     "name": "Liam RYKERS",
     "country": "BEL",
     "points": 16.8,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/belgium-size2.png"
   },
   {
-    "rank": 42,
+    "rank": 44,
     "name": "CHRISTOS TRYFONOS",
     "country": "CYP",
     "points": 16.56,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/cyprus-size2.png"
   },
   {
-    "rank": 43,
+    "rank": 45,
+    "name": "Viktor KARPENKO",
+    "country": "UKR",
+    "points": 16.54,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/ukraine-size2.png"
+  },
+  {
+    "rank": 46,
+    "name": "Pawel KARPIERZ",
+    "country": "POL",
+    "points": 16.05,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/poland-size2.png"
+  },
+  {
+    "rank": 47,
     "name": "Valentin LAZAROV",
     "country": "BUL",
     "points": 15.98,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/bulgaria-size2.png"
   },
   {
-    "rank": 44,
-    "name": "Lisandros KHACHATRYAN",
-    "country": "GER",
-    "points": 15.6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/germany-size2.png"
-  },
-  {
-    "rank": 45,
-    "name": "Aaron LECHTHALER",
-    "country": "AUT",
-    "points": 15.46,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/austria-size2.png"
-  },
-  {
-    "rank": 46,
+    "rank": 48,
     "name": "Joshua KEEGAN",
     "country": "IRL",
     "points": 15.12,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/ireland-size2.png"
   },
   {
-    "rank": 47,
-    "name": "Boris OGNYANOV",
-    "country": "BUL",
-    "points": 14.4,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/bulgaria-size2.png"
-  },
-  {
-    "rank": 48,
-    "name": "Dombi PATRIK",
-    "country": "ROU",
-    "points": 14.16,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/romania-size2.png"
-  },
-  {
     "rank": 49,
+    "name": "Aaron LECHTHALER",
+    "country": "AUT",
+    "points": 14.4,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/austria-size2.png"
+  },
+  {
+    "rank": 50,
     "name": "Michele SANTANGELO",
     "country": "ITA",
     "points": 14.09,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
   },
   {
-    "rank": 50,
+    "rank": 51,
     "name": "Adem Ghislain DE BUYST",
     "country": "BEL",
     "points": 13.6,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/belgium-size2.png"
   },
   {
-    "rank": 51,
+    "rank": 52,
     "name": "CONSTANTINOS KORELLIS",
     "country": "CYP",
     "points": 13.5,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/cyprus-size2.png"
   },
   {
-    "rank": 52,
+    "rank": 53,
     "name": "Adrian CHIVA MONTAÑES",
     "country": "ESP",
     "points": 13.02,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
   },
   {
-    "rank": 53,
-    "name": "Leighton BYRNE",
-    "country": "GBR",
-    "points": 12.96,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/great-britain-size2.png"
-  },
-  {
     "rank": 54,
-    "name": "Kristijan TIMARAC",
-    "country": "SER",
-    "points": 12.96,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/serbia-size2.png"
-  },
-  {
-    "rank": 55,
     "name": "DIMITRIOS NIOPLIAS",
     "country": "GRE",
     "points": 12.96,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
+    "rank": 55,
+    "name": "Leighton BYRNE",
+    "country": "GBR",
+    "points": 12.96,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/great-britain-size2.png"
+  },
+  {
     "rank": 56,
-    "name": "Viktor KARPENKO",
-    "country": "UKR",
-    "points": 12.31,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/ukraine-size2.png"
+    "name": "Andraz VASL GALIC",
+    "country": "SLO",
+    "points": 12,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/slovenia-size2.png"
   },
   {
     "rank": 57,
@@ -400,129 +400,129 @@
   },
   {
     "rank": 58,
-    "name": "Andraz VASL GALIC",
-    "country": "SLO",
-    "points": 12,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/slovenia-size2.png"
-  },
-  {
-    "rank": 59,
-    "name": "Muhammed Ali UZUM",
-    "country": "TUR",
-    "points": 11.88,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
-  },
-  {
-    "rank": 60,
     "name": "Amir Ali HOSSEINI",
     "country": "GER",
     "points": 11.76,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/germany-size2.png"
   },
   {
-    "rank": 61,
+    "rank": 59,
     "name": "Matias KOPRIVNIK",
     "country": "SLO",
     "points": 11.7,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/slovenia-size2.png"
   },
   {
-    "rank": 62,
-    "name": "DORUK EKER",
-    "country": "TUR",
-    "points": 11.52,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
+    "rank": 60,
+    "name": "KYRIAKOS DOUKAS",
+    "country": "GRE",
+    "points": 11.23,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 63,
+    "rank": 61,
     "name": "PANAGIOTIS DIMITRAKOPOULOS",
     "country": "GRE",
     "points": 11.23,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 64,
+    "rank": 62,
     "name": "Pablo SUÁREZ RODRÍGUEZ",
     "country": "ESP",
     "points": 10.8,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
   },
   {
-    "rank": 65,
+    "rank": 63,
     "name": "VASILEIOS DOMPAS",
     "country": "GRE",
     "points": 10.54,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 66,
+    "rank": 64,
     "name": "Gabriel AMADO GARCÍA",
     "country": "ESP",
     "points": 10.08,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
   },
   {
-    "rank": 67,
-    "name": "Mattia SIGNORETTI",
-    "country": "ITA",
-    "points": 10,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
-  },
-  {
-    "rank": 68,
-    "name": "Pawel KARPIERZ",
-    "country": "POL",
-    "points": 10,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/poland-size2.png"
-  },
-  {
-    "rank": 69,
-    "name": "Iasonas TSALIS",
-    "country": "GRE",
-    "points": 10,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
-  },
-  {
-    "rank": 70,
+    "rank": 65,
     "name": "THOMAS CHATZIARAPIDIS",
     "country": "GRE",
     "points": 10,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 71,
+    "rank": 66,
+    "name": "Mattia SIGNORETTI",
+    "country": "ITA",
+    "points": 10,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
+  },
+  {
+    "rank": 67,
+    "name": "Iasonas TSALIS",
+    "country": "GRE",
+    "points": 10,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
+  },
+  {
+    "rank": 68,
     "name": "Salvatore PORTOGHESE",
     "country": "ITA",
     "points": 9.95,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
   },
   {
-    "rank": 72,
+    "rank": 69,
     "name": "Roman SOLOVEI",
     "country": "UKR",
     "points": 9.9,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/ukraine-size2.png"
   },
   {
-    "rank": 73,
+    "rank": 70,
     "name": "SOTIRIOS TILEMACHOU",
     "country": "GRE",
     "points": 9.37,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 74,
+    "rank": 71,
     "name": "Ethan TVIZER",
     "country": "ISR",
     "points": 9.18,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/israel-size2.png"
   },
   {
-    "rank": 75,
-    "name": "Christos SOFOKLEOUS",
-    "country": "CYP",
+    "rank": 72,
+    "name": "NIKOLAOS TOLIOS",
+    "country": "GRE",
     "points": 9.07,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/cyprus-size2.png"
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
+  },
+  {
+    "rank": 73,
+    "name": "ALEXANDROS XRISTOS ARVANITIDIS",
+    "country": "GRE",
+    "points": 9.07,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
+  },
+  {
+    "rank": 74,
+    "name": "Francesco Pio DIODATO",
+    "country": "ITA",
+    "points": 9.07,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
+  },
+  {
+    "rank": 75,
+    "name": "Lyubomir VULCHEV",
+    "country": "BUL",
+    "points": 9.07,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/bulgaria-size2.png"
   },
   {
     "rank": 76,
@@ -533,17 +533,17 @@
   },
   {
     "rank": 77,
-    "name": "MILOŠ KRSTIC",
-    "country": "SER",
-    "points": 9.07,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/serbia-size2.png"
-  },
-  {
-    "rank": 78,
     "name": "Uladzislau BUTSKO",
     "country": "BLR",
     "points": 9.07,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/belarus-size2.png"
+  },
+  {
+    "rank": 78,
+    "name": "CHRISTOS CHATZOPOULOS",
+    "country": "GRE",
+    "points": 9.07,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
     "rank": 79,
@@ -554,563 +554,563 @@
   },
   {
     "rank": 80,
-    "name": "CHRISTOS CHATZOPOULOS",
-    "country": "GRE",
+    "name": "Christos SOFOKLEOUS",
+    "country": "CYP",
     "points": 9.07,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/cyprus-size2.png"
   },
   {
     "rank": 81,
-    "name": "KYRIAKOS DOUKAS",
-    "country": "GRE",
-    "points": 9.07,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
-  },
-  {
-    "rank": 82,
-    "name": "Lyubomir VULCHEV",
-    "country": "BUL",
-    "points": 9.07,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/bulgaria-size2.png"
-  },
-  {
-    "rank": 83,
-    "name": "NIKOLAOS TOLIOS",
-    "country": "GRE",
-    "points": 9.07,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
-  },
-  {
-    "rank": 84,
-    "name": "ALEXANDROS XRISTOS ARVANITIDIS",
-    "country": "GRE",
-    "points": 9.07,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
-  },
-  {
-    "rank": 85,
-    "name": "Francesco Pio DIODATO",
-    "country": "ITA",
-    "points": 9.07,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
-  },
-  {
-    "rank": 86,
     "name": "Ivan SANCHEZ MENENDEZ",
     "country": "ESP",
     "points": 9.02,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
   },
   {
-    "rank": 87,
-    "name": "Salih Emir UNLU",
-    "country": "TUR",
-    "points": 8.64,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
+    "rank": 82,
+    "name": "Ivan BORISLAVOV",
+    "country": "BUL",
+    "points": 8.71,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/bulgaria-size2.png"
   },
   {
-    "rank": 88,
+    "rank": 83,
     "name": "NIKOLAOS VATHAKOS",
     "country": "GRE",
     "points": 8.1,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 89,
+    "rank": 84,
     "name": "Shalev BEN DAYAN",
     "country": "ISR",
     "points": 8.1,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/israel-size2.png"
   },
   {
-    "rank": 90,
-    "name": "Samet Mert KONUKCU",
-    "country": "TUR",
-    "points": 7.34,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
+    "rank": 85,
+    "name": "Domonkos NOVÁK-FILIPICH",
+    "country": "HUN",
+    "points": 7.92,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/hungary-size2.png"
   },
   {
-    "rank": 91,
-    "name": "Andrej HORNAK",
-    "country": "SVK",
-    "points": 7.2,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/slovakia-size2.png"
+    "rank": 86,
+    "name": "Aliaksandr PRASHNIKAU",
+    "country": "BLR",
+    "points": 7.83,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/belarus-size2.png"
   },
   {
-    "rank": 92,
-    "name": "Eldar OZOV",
-    "country": "RUS",
-    "points": 7.2,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/russia-size2.png"
+    "rank": 87,
+    "name": "TOMA BULAJA",
+    "country": "CRO",
+    "points": 7.83,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/croatia-size2.png"
   },
   {
-    "rank": 93,
-    "name": "Terry Long VANG",
-    "country": "FRA",
-    "points": 7.2,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/france-size2.png"
-  },
-  {
-    "rank": 94,
+    "rank": 88,
     "name": "DIMITRIOS PAPADOPOULOS",
     "country": "GRE",
     "points": 7.2,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 95,
+    "rank": 89,
+    "name": "Andrej HORNAK",
+    "country": "SVK",
+    "points": 7.2,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/slovakia-size2.png"
+  },
+  {
+    "rank": 90,
+    "name": "Terry Long VANG",
+    "country": "FRA",
+    "points": 7.2,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/france-size2.png"
+  },
+  {
+    "rank": 91,
+    "name": "Davide SCARAFILE",
+    "country": "ITA",
+    "points": 7.2,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
+  },
+  {
+    "rank": 92,
     "name": "Zlatomir KOLEV",
     "country": "BUL",
     "points": 7.2,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/bulgaria-size2.png"
   },
   {
-    "rank": 96,
-    "name": "VITO ŽUNIĆ",
-    "country": "CRO",
-    "points": 7.2,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/croatia-size2.png"
-  },
-  {
-    "rank": 97,
+    "rank": 93,
     "name": "Franciszek BURZYNSKI",
     "country": "POL",
     "points": 7.2,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/poland-size2.png"
   },
   {
-    "rank": 98,
+    "rank": 94,
+    "name": "VITO ŽUNIĆ",
+    "country": "CRO",
+    "points": 7.2,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/croatia-size2.png"
+  },
+  {
+    "rank": 95,
     "name": "Léo LAVILLAT",
     "country": "FRA",
     "points": 6.62,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/france-size2.png"
   },
   {
-    "rank": 99,
+    "rank": 96,
     "name": "Alan ZAHIROVIĆ",
     "country": "BIH",
     "points": 6.48,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/bosnia-and-herzegovina-size2.png"
   },
   {
-    "rank": 100,
-    "name": "BERKAY UCE",
-    "country": "TUR",
-    "points": 6.35,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
-  },
-  {
-    "rank": 101,
+    "rank": 97,
     "name": "ATHANASIOS PANAGIOTIS KRIKOS",
     "country": "GRE",
     "points": 6.35,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 102,
-    "name": "MEHMET YALCIN",
-    "country": "TUR",
-    "points": 6.35,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
-  },
-  {
-    "rank": 103,
-    "name": "Maurizio LISI",
-    "country": "ITA",
-    "points": 6.35,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
-  },
-  {
-    "rank": 104,
+    "rank": 98,
     "name": "VASILEIOS FALIERIS",
     "country": "GRE",
     "points": 6.35,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 105,
+    "rank": 99,
+    "name": "Maurizio LISI",
+    "country": "ITA",
+    "points": 6.35,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
+  },
+  {
+    "rank": 100,
     "name": "Lukas AYOUB",
     "country": "SWE",
     "points": 6.35,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/sweden-size2.png"
   },
   {
-    "rank": 106,
-    "name": "SUKRU CINAR YILMAZ",
-    "country": "TUR",
-    "points": 6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
+    "rank": 101,
+    "name": "Christos TSANTILAS",
+    "country": "GRE",
+    "points": 6.05,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 107,
+    "rank": 102,
+    "name": "IOANNIS SIMOS",
+    "country": "GRE",
+    "points": 6,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
+  },
+  {
+    "rank": 103,
     "name": "Zakhar ZHDAN",
     "country": "BLR",
     "points": 6,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/belarus-size2.png"
   },
   {
-    "rank": 108,
+    "rank": 104,
     "name": "Nuno Filipe DE MOURA GUSMÃO",
     "country": "POR",
     "points": 6,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/portugal-size2.png"
   },
   {
-    "rank": 109,
-    "name": "Ahmet Emin KILINC",
-    "country": "TUR",
-    "points": 6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
-  },
-  {
-    "rank": 110,
+    "rank": 105,
     "name": "Simón Andrés MUÑOZ CÁCERES",
     "country": "ESP",
     "points": 6,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
   },
   {
-    "rank": 111,
+    "rank": 106,
     "name": "Hector RABANAL GARCIA",
     "country": "ESP",
     "points": 5.94,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
   },
   {
-    "rank": 112,
+    "rank": 107,
+    "name": "GEORGIOS LAZANAS",
+    "country": "GRE",
+    "points": 5.76,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
+  },
+  {
+    "rank": 108,
     "name": "Moritz HEIMANN",
     "country": "LUX",
     "points": 4.86,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/luxembourg-size2.png"
   },
   {
-    "rank": 113,
+    "rank": 109,
     "name": "Hugo AGUILAR PELAEZ",
     "country": "ESP",
     "points": 4.86,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
   },
   {
-    "rank": 114,
-    "name": "Ivan KULYK",
-    "country": "UKR",
-    "points": 4.54,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/ukraine-size2.png"
-  },
-  {
-    "rank": 115,
+    "rank": 110,
     "name": "Lav DOBRIKOVIĆ",
     "country": "SER",
     "points": 4.54,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/serbia-size2.png"
   },
   {
-    "rank": 116,
-    "name": "Christos TSANTILAS",
-    "country": "GRE",
+    "rank": 111,
+    "name": "Ivan KULYK",
+    "country": "UKR",
     "points": 4.54,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/ukraine-size2.png"
   },
   {
-    "rank": 117,
+    "rank": 112,
     "name": "Arkhyp KURIAN",
     "country": "UKR",
     "points": 4.5,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/ukraine-size2.png"
   },
   {
-    "rank": 118,
-    "name": "Domonkos NOVÁK-FILIPICH",
-    "country": "HUN",
-    "points": 4.32,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/hungary-size2.png"
-  },
-  {
-    "rank": 119,
-    "name": "ANDREAS KONTOGEORGAKOPOULOS",
-    "country": "GRE",
-    "points": 4.32,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
-  },
-  {
-    "rank": 120,
-    "name": "Thai An TRUNG MAI",
-    "country": "NOR",
+    "rank": 113,
+    "name": "Khalil Ahmed KAMIL",
+    "country": "DEN",
     "points": 4.23,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/norway-size2.png"
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/denmark-size2.png"
   },
   {
-    "rank": 121,
-    "name": "Maksim PLYSHEUSKI",
-    "country": "BLR",
+    "rank": 114,
+    "name": "Damjan GJUROVSKI",
+    "country": "MKD",
     "points": 4.23,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/belarus-size2.png"
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/macedonia-size2.png"
   },
   {
-    "rank": 122,
+    "rank": 115,
+    "name": "Aram ZAKHARYAN",
+    "country": "ARM",
+    "points": 4.23,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/armenia-size2.png"
+  },
+  {
+    "rank": 116,
+    "name": "Destan ÇUKAJ",
+    "country": "ALB",
+    "points": 4.23,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/albania-size2.png"
+  },
+  {
+    "rank": 117,
     "name": "Tony MÜLLER",
     "country": "GER",
     "points": 3.89,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/germany-size2.png"
   },
   {
-    "rank": 123,
+    "rank": 118,
     "name": "Christian MARANGOLO",
     "country": "ITA",
     "points": 3.83,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
   },
   {
-    "rank": 124,
-    "name": "GEORGIOS LAZANAS",
+    "rank": 119,
+    "name": "NIKOLAOS TRIANTAFYLLOU",
     "country": "GRE",
     "points": 3.6,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 125,
-    "name": "Finnlay DUFFY",
-    "country": "GBR",
+    "rank": 120,
+    "name": "ANDREJ SENKAS",
+    "country": "CRO",
     "points": 3.6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/great-britain-size2.png"
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/croatia-size2.png"
   },
   {
-    "rank": 126,
-    "name": "Szymon SABAT",
-    "country": "POL",
+    "rank": 121,
+    "name": "Jacopo PIANU",
+    "country": "ITA",
     "points": 3.6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/poland-size2.png"
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/italy-size2.png"
   },
   {
-    "rank": 127,
-    "name": "Aliaksandr PRASHNIKAU",
-    "country": "BLR",
-    "points": 3.6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/belarus-size2.png"
-  },
-  {
-    "rank": 128,
-    "name": "Alexandru CEMIRTAN",
-    "country": "MDA",
-    "points": 3.6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/moldova-size2.png"
-  },
-  {
-    "rank": 129,
-    "name": "Yoric Luca INCERPI PRICEPUTU",
-    "country": "ESP",
-    "points": 3.6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
-  },
-  {
-    "rank": 130,
-    "name": "Ruslan GUSEINOV",
-    "country": "RUS",
-    "points": 3.6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/russia-size2.png"
-  },
-  {
-    "rank": 131,
-    "name": "ISMAIL MIRAC DILEKCI",
-    "country": "TUR",
-    "points": 3.6,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
-  },
-  {
-    "rank": 132,
+    "rank": 122,
     "name": "Louis LEPIDE",
     "country": "FRA",
     "points": 3.6,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/france-size2.png"
   },
   {
-    "rank": 133,
-    "name": "Zakhar PAVLOV",
-    "country": "GER",
-    "points": 3.24,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/germany-size2.png"
+    "rank": 123,
+    "name": "Finnlay DUFFY",
+    "country": "GBR",
+    "points": 3.6,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/great-britain-size2.png"
   },
   {
-    "rank": 134,
+    "rank": 124,
+    "name": "Yoric Luca INCERPI PRICEPUTU",
+    "country": "ESP",
+    "points": 3.6,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
+  },
+  {
+    "rank": 125,
+    "name": "Szymon SABAT",
+    "country": "POL",
+    "points": 3.6,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/poland-size2.png"
+  },
+  {
+    "rank": 126,
     "name": "Liam RASMUSSON",
     "country": "SWE",
     "points": 3.24,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/sweden-size2.png"
   },
   {
-    "rank": 135,
-    "name": "ATILLA GURCAN",
-    "country": "TUR",
+    "rank": 127,
+    "name": "Zakhar PAVLOV",
+    "country": "GER",
     "points": 3.24,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/germany-size2.png"
   },
   {
-    "rank": 136,
-    "name": "DOMINIK MIŠIĆ",
-    "country": "CRO",
-    "points": 3.02,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/croatia-size2.png"
+    "rank": 128,
+    "name": "Maksim PLYSHEUSKI",
+    "country": "BLR",
+    "points": 3.17,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/belarus-size2.png"
   },
   {
-    "rank": 137,
-    "name": "Ebedin CICEK",
-    "country": "TUR",
-    "points": 3.02,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
+    "rank": 129,
+    "name": "Thai An TRUNG MAI",
+    "country": "NOR",
+    "points": 3.17,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/norway-size2.png"
   },
   {
-    "rank": 138,
-    "name": "HALIL IBRAHIM SAHIN",
-    "country": "TUR",
-    "points": 3.02,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
-  },
-  {
-    "rank": 139,
-    "name": "TAGIR ANDRUKHAEV",
-    "country": "RUS",
-    "points": 3.02,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/russia-size2.png"
-  },
-  {
-    "rank": 140,
+    "rank": 130,
     "name": "Yordan DIMITROV",
     "country": "BUL",
     "points": 3.02,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/bulgaria-size2.png"
   },
   {
-    "rank": 141,
+    "rank": 131,
     "name": "Daniel Carmelo BARRANCO ISAEVA",
     "country": "ESP",
     "points": 3.02,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
   },
   {
-    "rank": 142,
-    "name": "Rohan SOEKHA",
-    "country": "NED",
-    "points": 3.02,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/netherlands-size2.png"
-  },
-  {
-    "rank": 143,
+    "rank": 132,
     "name": "Mouhamed Yasin JEBAHI",
     "country": "GER",
     "points": 3.02,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/germany-size2.png"
   },
   {
-    "rank": 144,
-    "name": "Evander André Lysholm SCHRØEN",
-    "country": "NOR",
-    "points": 2.7,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/norway-size2.png"
+    "rank": 133,
+    "name": "Rohan SOEKHA",
+    "country": "NED",
+    "points": 3.02,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/netherlands-size2.png"
   },
   {
-    "rank": 145,
+    "rank": 134,
+    "name": "DOMINIK MIŠIĆ",
+    "country": "CRO",
+    "points": 3.02,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/croatia-size2.png"
+  },
+  {
+    "rank": 135,
     "name": "Marko MITEVSKI",
     "country": "MKD",
     "points": 2.7,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/macedonia-size2.png"
   },
   {
-    "rank": 146,
-    "name": "Victor RUDBECK",
-    "country": "DEN",
-    "points": 2.7,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/denmark-size2.png"
-  },
-  {
-    "rank": 147,
-    "name": "Davud MUŠIJA",
-    "country": "BIH",
-    "points": 2.7,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/bosnia-and-herzegovina-size2.png"
-  },
-  {
-    "rank": 148,
+    "rank": 136,
     "name": "Jan-Ole BECKER",
     "country": "GER",
     "points": 2.7,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/germany-size2.png"
   },
   {
-    "rank": 149,
+    "rank": 137,
+    "name": "Davud MUŠIJA",
+    "country": "BIH",
+    "points": 2.7,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/bosnia-and-herzegovina-size2.png"
+  },
+  {
+    "rank": 138,
+    "name": "Victor RUDBECK",
+    "country": "DEN",
+    "points": 2.7,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/denmark-size2.png"
+  },
+  {
+    "rank": 139,
+    "name": "Evander André Lysholm SCHRØEN",
+    "country": "NOR",
+    "points": 2.7,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/norway-size2.png"
+  },
+  {
+    "rank": 140,
     "name": "Kevinas KAREIVA",
     "country": "LTU",
     "points": 2.27,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/lithuania-size2.png"
   },
   {
-    "rank": 150,
-    "name": "Osman Emin CANDAN",
-    "country": "TUR",
-    "points": 2.27,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
-  },
-  {
-    "rank": 151,
-    "name": "ARAS TAYFUN UCAR",
-    "country": "TUR",
+    "rank": 141,
+    "name": "João MENDONÇA",
+    "country": "POR",
     "points": 2.16,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/portugal-size2.png"
   },
   {
-    "rank": 152,
-    "name": "Daniele GOULOUBI NKODO",
-    "country": "BEL",
+    "rank": 142,
+    "name": "Adria CORRAL POU",
+    "country": "ESP",
     "points": 2.16,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/belgium-size2.png"
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
   },
   {
-    "rank": 153,
-    "name": "DOGUKAN ACIKGOZ",
-    "country": "TUR",
+    "rank": 143,
+    "name": "Alexander STEIN",
+    "country": "GER",
     "points": 2.16,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/germany-size2.png"
   },
   {
-    "rank": 154,
+    "rank": 144,
+    "name": "Stefano SANFILIPPO",
+    "country": "GER",
+    "points": 2.16,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/germany-size2.png"
+  },
+  {
+    "rank": 145,
+    "name": "David José dos Santos MOTA",
+    "country": "POR",
+    "points": 2.16,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/portugal-size2.png"
+  },
+  {
+    "rank": 146,
     "name": "Cibrán SANDE CASTRO",
     "country": "ESP",
     "points": 2.16,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
   },
   {
-    "rank": 155,
+    "rank": 147,
+    "name": "Dylan DANIELSSON",
+    "country": "SWE",
+    "points": 2.16,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/sweden-size2.png"
+  },
+  {
+    "rank": 148,
     "name": "Sergio VALVERDE SANCHEZ",
     "country": "ESP",
     "points": 2.16,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
   },
   {
-    "rank": 156,
+    "rank": 149,
+    "name": "Nhat Minh VU",
+    "country": "POL",
+    "points": 2.16,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/poland-size2.png"
+  },
+  {
+    "rank": 150,
+    "name": "Stanislaw NOWACZYK",
+    "country": "POL",
+    "points": 2.16,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/poland-size2.png"
+  },
+  {
+    "rank": 151,
     "name": "Eneko ROMO LOPEZ",
     "country": "ESP",
     "points": 2.16,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
   },
   {
+    "rank": 152,
+    "name": "Hordii SHVETSOV",
+    "country": "UKR",
+    "points": 2.16,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/ukraine-size2.png"
+  },
+  {
+    "rank": 153,
+    "name": "Stanislaw GROBELSKI",
+    "country": "POL",
+    "points": 2.16,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/poland-size2.png"
+  },
+  {
+    "rank": 154,
+    "name": "DIMITRIOS KOTSOPOULOS",
+    "country": "GRE",
+    "points": 2.16,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
+  },
+  {
+    "rank": 155,
+    "name": "Tsimur OSIPCHYK",
+    "country": "BLR",
+    "points": 2.16,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/belarus-size2.png"
+  },
+  {
+    "rank": 156,
+    "name": "Nikolaos NIKOLAKOPOULOS",
+    "country": "GRE",
+    "points": 2.16,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
+  },
+  {
     "rank": 157,
+    "name": "Daniele GOULOUBI NKODO",
+    "country": "BEL",
+    "points": 2.16,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/belgium-size2.png"
+  },
+  {
+    "rank": 158,
     "name": "Dion Gabriel MAUTZ",
     "country": "GER",
     "points": 2.16,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/germany-size2.png"
   },
   {
-    "rank": 158,
+    "rank": 159,
     "name": "Luis WETZSTEIN",
     "country": "GER",
     "points": 2.16,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/germany-size2.png"
-  },
-  {
-    "rank": 159,
-    "name": "Arif ULU",
-    "country": "TUR",
-    "points": 2.16,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/turkey-size2.png"
   },
   {
     "rank": 160,
@@ -1121,188 +1121,111 @@
   },
   {
     "rank": 161,
-    "name": "DIMITRIOS KOTSOPOULOS",
-    "country": "GRE",
-    "points": 2.16,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
-  },
-  {
-    "rank": 162,
-    "name": "Nhat Minh VU",
-    "country": "POL",
-    "points": 2.16,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/poland-size2.png"
-  },
-  {
-    "rank": 163,
-    "name": "Adria CORRAL POU",
-    "country": "ESP",
-    "points": 2.16,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
-  },
-  {
-    "rank": 164,
-    "name": "Stanislaw GROBELSKI",
-    "country": "POL",
-    "points": 2.16,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/poland-size2.png"
-  },
-  {
-    "rank": 165,
-    "name": "Hordii SHVETSOV",
-    "country": "UKR",
-    "points": 2.16,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/ukraine-size2.png"
-  },
-  {
-    "rank": 166,
-    "name": "Stanislaw NOWACZYK",
-    "country": "POL",
-    "points": 2.16,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/poland-size2.png"
-  },
-  {
-    "rank": 167,
-    "name": "Dylan DANIELSSON",
-    "country": "SWE",
-    "points": 2.16,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/sweden-size2.png"
-  },
-  {
-    "rank": 168,
-    "name": "Stefano SANFILIPPO",
-    "country": "GER",
-    "points": 2.16,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/germany-size2.png"
-  },
-  {
-    "rank": 169,
-    "name": "Alexander STEIN",
-    "country": "GER",
-    "points": 2.16,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/germany-size2.png"
-  },
-  {
-    "rank": 170,
-    "name": "David NERPII",
-    "country": "MDA",
-    "points": 2.16,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/moldova-size2.png"
-  },
-  {
-    "rank": 171,
-    "name": "David José dos Santos MOTA",
-    "country": "POR",
-    "points": 2.16,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/portugal-size2.png"
-  },
-  {
-    "rank": 172,
-    "name": "Tsimur OSIPCHYK",
-    "country": "BLR",
-    "points": 2.16,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/belarus-size2.png"
-  },
-  {
-    "rank": 173,
-    "name": "João MENDONÇA",
-    "country": "POR",
-    "points": 2.16,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/portugal-size2.png"
-  },
-  {
-    "rank": 174,
-    "name": "DMITRII PONOMAREV",
-    "country": "RUS",
-    "points": 2.12,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/russia-size2.png"
-  },
-  {
-    "rank": 175,
-    "name": "BOGDAN NEMCHENKO",
-    "country": "RUS",
-    "points": 2.12,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/russia-size2.png"
-  },
-  {
-    "rank": 176,
     "name": "GEORGIOS - RAFAIL ANASTASIADIS",
     "country": "GRE",
     "points": 2.12,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 177,
+    "rank": 162,
     "name": "KONSTANTINOS PAPPAS",
     "country": "GRE",
     "points": 2.12,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 178,
+    "rank": 163,
     "name": "KONSTANTINOS KOUTSOURIDIS",
     "country": "GRE",
     "points": 1.62,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 179,
-    "name": "DIONYSIOS GEORGIOS ROUSSOS",
-    "country": "GRE",
-    "points": 1.62,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
-  },
-  {
-    "rank": 180,
+    "rank": 164,
     "name": "URKO GARRIDO LÓPEZ DE ALDA",
     "country": "ESP",
     "points": 1.62,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
   },
   {
-    "rank": 181,
+    "rank": 165,
+    "name": "DIONYSIOS GEORGIOS ROUSSOS",
+    "country": "GRE",
+    "points": 1.62,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
+  },
+  {
+    "rank": 166,
     "name": "NIKOLAOS LAZOS",
     "country": "GRE",
     "points": 1.62,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
   },
   {
-    "rank": 182,
+    "rank": 167,
     "name": "Leon FIRST",
     "country": "CRO",
     "points": 1.62,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/croatia-size2.png"
   },
   {
-    "rank": 183,
-    "name": "OSCAR MURCIA PALOMARES",
-    "country": "ESP",
-    "points": 1.51,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
-  },
-  {
-    "rank": 184,
-    "name": "Maksym KUZMIN",
-    "country": "UKR",
-    "points": 1.51,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/ukraine-size2.png"
-  },
-  {
-    "rank": 185,
-    "name": "Bruno GARCIA GONZÁLEZ",
-    "country": "ESP",
-    "points": 1.51,
-    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
-  },
-  {
-    "rank": 186,
+    "rank": 168,
     "name": "Younes AWAD",
     "country": "SUI",
     "points": 1.51,
     "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/switzerland-size2.png"
   },
   {
-    "rank": 187,
+    "rank": 169,
+    "name": "OSCAR MURCIA PALOMARES",
+    "country": "ESP",
+    "points": 1.51,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
+  },
+  {
+    "rank": 170,
+    "name": "IOANNIS KONSTANTINIDIS",
+    "country": "GRE",
+    "points": 1.51,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
+  },
+  {
+    "rank": 171,
+    "name": "DIMITRIOS KARAPANOS",
+    "country": "GRE",
+    "points": 1.51,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
+  },
+  {
+    "rank": 172,
+    "name": "Maksym KUZMIN",
+    "country": "UKR",
+    "points": 1.51,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/ukraine-size2.png"
+  },
+  {
+    "rank": 173,
+    "name": "STYLIANOS GKOTSOULIAS",
+    "country": "GRE",
+    "points": 1.51,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/greece-size2.png"
+  },
+  {
+    "rank": 174,
+    "name": "Bruno GARCIA GONZÁLEZ",
+    "country": "ESP",
+    "points": 1.51,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/spain-size2.png"
+  },
+  {
+    "rank": 175,
+    "name": "Abdoulah DABUSSI",
+    "country": "BUL",
+    "points": 1.51,
+    "flagUrl": "https://assets.simplycompete.com/scmt/images/countryFlags/bulgaria-size2.png"
+  },
+  {
+    "rank": 176,
     "name": "Stefano RUCCO",
     "country": "ITA",
     "points": 1.13,
